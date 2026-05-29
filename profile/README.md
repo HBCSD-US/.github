@@ -1,8 +1,8 @@
 ## Hi there 👋
 
-Welcome to the HBCSD-US GitHub, this is the official (GitHub for Huntington Beach City School District)[https://hbcsd.us/].
+Welcome to the HBCSD-US GitHub, this is the official [GitHub for Huntington Beach City School District](https://hbcsd.us/).
 
-We the (Technology Services team)[https://hbcsd.us/technologyservices] build, document, and maintain practical technology tools that support school district IT operations, classroom technology, staff devices, and day-to-day support workflows.
+We the [Technology Services team](https://hbcsd.us/technologyservices) build, document, and maintain practical technology tools that support school district IT operations, classroom technology, staff devices, and day-to-day support workflows.
 
 Our goal is simple: make common technology tasks easier, safer, and more consistent for the people who keep classrooms and offices running.
 
